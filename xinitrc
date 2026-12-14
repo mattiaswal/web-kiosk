@@ -4,7 +4,7 @@ xset s off
 xset -dpms
 xset s noblank
 xset -nocursor
-xrandr --output DSI-1 --rotate inverted
+#xrandr --output DSI-1 --rotate inverted
 
 unclutter-xfixes -idle 0.01 -root &
 
